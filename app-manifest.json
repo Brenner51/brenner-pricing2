@@ -1,0 +1,18 @@
+{
+  "id": "/app",
+  "name": "Brenner Recycling",
+  "short_name": "Brenner",
+  "description": "Current scrap metal prices, a load estimator, hours and directions.",
+  "start_url": "/app",
+  "scope": "/app",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#005da4",
+  "icons": [
+    {
+      "src": "/app-logo.png",
+      "sizes": "600x600",
+      "type": "image/png"
+    }
+  ]
+}
